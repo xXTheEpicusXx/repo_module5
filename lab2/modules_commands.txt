@@ -1,0 +1,3 @@
+insmod proc_io.ko
+dmesg | less
+rmmod proc_io.ko

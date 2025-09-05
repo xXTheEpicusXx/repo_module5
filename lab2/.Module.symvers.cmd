@@ -1,0 +1,1 @@
+savedcmd_/home/andrey/repo_module5/lab2/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/andrey/repo_module5/lab2/Module.symvers -T /home/andrey/repo_module5/lab2/modules.order -i Module.symvers -e 

@@ -1,0 +1,1 @@
+savedcmd_/home/andrey/repo_module5/lab2/proc_io.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/andrey/repo_module5/lab2/proc_io.ko /home/andrey/repo_module5/lab2/proc_io.o /home/andrey/repo_module5/lab2/proc_io.mod.o
